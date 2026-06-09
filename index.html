@@ -1,0 +1,1244 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Charles Anene — Full-Stack Developer, Fintech Founder & Entrepreneur building products that work for Africa."
+    />
+    <meta
+      name="keywords"
+      content="Charles Anene, Full-Stack Developer, Fintech, Nigeria, Portfolio, SaaS, AI"
+    />
+    <meta name="author" content="Charles Anene" />
+    <meta
+      property="og:title"
+      content="Charles Anene — Full-Stack Developer & Fintech Founder"
+    />
+    <meta
+      property="og:description"
+      content="Building scalable fintech, SaaS, and AI products that solve real problems across Africa."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#0A0A0F" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+
+    <title>Charles Anene — Full-Stack Developer & Fintech Founder</title>
+  </head>
+  <body>
+    <!-- ===== KANJI FLOATING DECORATIONS ===== -->
+    <div class="kanji-float kanji-float-1" aria-hidden="true">構</div>
+    <div class="kanji-float kanji-float-2" aria-hidden="true">築</div>
+    <div class="kanji-float kanji-float-3" aria-hidden="true">創</div>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+      <div class="container">
+        <a href="#home" class="nav-logo">Charles<span>.</span></a>
+
+        <ul class="nav-links" role="menubar">
+          <li role="none">
+            <a href="#home" role="menuitem" class="active">Home</a>
+          </li>
+          <li role="none"><a href="#about" role="menuitem">About</a></li>
+          <li role="none"><a href="#skills" role="menuitem">Skills</a></li>
+          <li role="none"><a href="#projects" role="menuitem">Projects</a></li>
+          <li role="none">
+            <a href="#experience" role="menuitem">Experience</a>
+          </li>
+          <li role="none"><a href="#services" role="menuitem">Services</a></li>
+          <li role="none">
+            <a href="#testimonials" role="menuitem">Testimonials</a>
+          </li>
+          <li role="none"><a href="#contact" role="menuitem">Contact</a></li>
+        </ul>
+
+        <button class="theme-toggle" aria-label="Toggle theme">
+          <span class="theme-icon"><i class="fas fa-moon"></i></span>
+        </button>
+
+        <div
+          class="hamburger"
+          aria-label="Toggle menu"
+          role="button"
+          tabindex="0"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section id="home" class="hero">
+      <canvas id="particles-canvas"></canvas>
+
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="hero-badge-dot"></span>
+            Available for opportunities
+          </div>
+
+          <h1>
+            <span class="accent-text">I Build Products</span><br />
+            <span>That Work For</span><br />
+            <span class="typewriter-container">
+              <span id="typewriter-text"></span>
+              <span class="typewriter-cursor"></span>
+            </span>
+          </h1>
+
+          <p class="hero-subheadline">
+            Full-Stack Developer
+            <span style="color: var(--text-muted)">•</span> Fintech Founder
+            <span style="color: var(--text-muted)">•</span> Entrepreneur
+          </p>
+
+          <p class="hero-description">
+            Building scalable fintech, SaaS, and AI products that solve real
+            problems across Africa. I don't just write code — I build systems
+            that move people forward.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">
+              View My Work
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Let's Talk</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <h3 class="counter accent-text" data-target="3">0</h3>
+              <p>Years Experience</p>
+            </div>
+            <div class="hero-stat">
+              <h3 class="counter accent-text" data-target="5">0</h3>
+              <p>Products Built</p>
+            </div>
+            <div class="hero-stat">
+              <h3 class="counter accent-text" data-target="100">0</h3>
+              <p>Users Impacted</p>
+            </div>
+            <div class="hero-stat">
+              <h3>
+                <i
+                  class="fas fa-location-dot"
+                  style="color: var(--primary); font-size: 1.5rem"
+                ></i>
+              </h3>
+              <p>Nigeria</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-indicator">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section id="about" class="section">
+      <div class="section-glow section-glow-1"></div>
+      <div class="section-glow section-glow-2"></div>
+      <div class="container">
+        <div class="section-header reveal fade-up">
+          <span class="section-label">About</span>
+          <h2 class="section-title">Who I Am</h2>
+          <div class="glow-line"></div>
+          <p class="section-subtitle">
+            Developer. Builder. Founder. Entrepreneur.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-image-wrapper reveal fade-left">
+            <div class="about-image glass-card">
+              <img
+                src="./assets/image/nagi.jpeg"
+                alt=""
+                class="about-image-emoji"
+              />
+            </div>
+          </div>
+
+          <div class="about-content reveal fade-right">
+            <h2>
+              Building Africa's
+              <span class="accent-text">Digital Future</span>
+            </h2>
+
+            <p>
+              I'm Charles Anene — a full-stack developer, fintech founder, and
+              entrepreneur based in Nigeria. I build products that bridge the
+              gap between cutting-edge technology and real African problems.
+            </p>
+
+            <p>
+              From smart wallets to AI-powered legal assistants, I create
+              scalable solutions that don't just work — they work
+              <em>for Africa</em>. Every product I ship is designed with the
+              unique constraints and opportunities of the African market in
+              mind.
+            </p>
+
+            <p>
+              When I'm not shipping code, I'm thinking about product-market fit,
+              leading teams, and figuring out how technology can drive financial
+              inclusion on the continent.
+            </p>
+
+            <div class="about-stats">
+              <div class="about-stat glass-card">
+                <div class="about-stat-number counter" data-target="3">0</div>
+                <div class="about-stat-label">Years Building</div>
+              </div>
+              <div class="about-stat glass-card">
+                <div class="about-stat-number counter" data-target="5">0</div>
+                <div class="about-stat-label">Products Shipped</div>
+              </div>
+              <div class="about-stat glass-card">
+                <div class="about-stat-number counter" data-target="100">0</div>
+                <div class="about-stat-label">Users Served</div>
+              </div>
+              <div class="about-stat glass-card">
+                <div class="about-stat-number">
+                  <i class="fas fa-location-dot"></i>
+                </div>
+                <div class="about-stat-label">Proudly Nigerian</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- ===== SKILLS SECTION ===== -->
+    <section id="skills" class="section">
+      <div class="section-glow section-glow-1"></div>
+      <div class="section-glow section-glow-2"></div>
+      <div class="container">
+        <div class="section-header reveal fade-up">
+          <span class="section-label">Skills</span>
+          <h2 class="section-title">Tech Stack</h2>
+          <div class="glow-line"></div>
+          <p class="section-subtitle">
+            The tools I use to build modern, scalable products.
+          </p>
+        </div>
+
+        <div class="skills-grid stagger-children">
+          <!-- Frontend -->
+          <div class="skill-category">
+            <div class="skill-category-header">
+              <div class="skill-category-icon"><i class="fas fa-code"></i></div>
+              <h3 class="skill-category-title">Frontend</h3>
+              <span class="skill-category-count">5</span>
+            </div>
+            <div class="skill-item">
+              <div class="skill-item-top">
+                <i class="skill-icon fas fa-globe"></i>
+                <div class="skill-info">
+                  <span class="skill-name">HTML / CSS</span>
+                  <span class="skill-meta">
+                    <span class="skill-percent">95%</span>
+                    <span class="skill-level expert">Expert</span>
+                  </span>
+                </div>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="95"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-item-top">
+                <i class="fa-brands fa-js"></i>
+                <div class="skill-info">
+                  <span class="skill-name">JavaScript</span>
+                  <span class="skill-meta">
+                    <span class="skill-percent">90%</span>
+                    <span class="skill-level expert">Expert</span>
+                  </span>
+                </div>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="90"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-item-top">
+                <i class="fa-brands fa-react"></i>
+                <div class="skill-info">
+                  <span class="skill-name">React</span>
+                  <span class="skill-meta">
+                    <span class="skill-percent">88%</span>
+                    <span class="skill-level advanced">Advanced</span>
+                  </span>
+                </div>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="88"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-item-top">
+                <i class="fa-solid fa-n"></i>
+                <div class="skill-info">
+                  <span class="skill-name">Next.js</span>
+                  <span class="skill-meta">
+                    <span class="skill-percent">85%</span>
+                    <span class="skill-level advanced">Advanced</span>
+                  </span>
+                </div>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="85"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-item-top">
+                <i class="fa-brands fa-js"></i>
+                <div class="skill-info">
+                  <span class="skill-name">TypeScript</span>
+                  <span class="skill-meta">
+                    <span class="skill-percent">82%</span>
+                    <span class="skill-level advanced">Advanced</span>
+                  </span>
+                </div>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="82"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Backend -->
+          <div class="skill-category">
+            <div class="skill-category-header">
+              <div class="skill-category-icon">
+                <i class="fas fa-gears"></i>
+              </div>
+              <h3 class="skill-category-title">Backend</h3>
+              <span class="skill-category-count">4</span>
+            </div>
+            <div class="skill-item">
+              <div class="skill-item-top">
+                <i class="fa-brands fa-node-js"></i>
+                <div class="skill-info">
+                  <span class="skill-name">Node.js</span>
+                  <span class="skill-meta">
+                    <span class="skill-percent">90%</span>
+                    <span class="skill-level expert">Expert</span>
+                  </span>
+                </div>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="90"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-item-top">
+                <i class="fa-brands fa-js"></i>
+                <div class="skill-info">
+                  <span class="skill-name">Express.js</span>
+                  <span class="skill-meta">
+                    <span class="skill-percent">88%</span>
+                    <span class="skill-level advanced">Advanced</span>
+                  </span>
+                </div>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="88"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-item-top">
+                <i class="fa-brands fa-php"></i>
+                <div class="skill-info">
+                  <span class="skill-name">PHP</span>
+                  <span class="skill-meta">
+                    <span class="skill-percent">70%</span>
+                    <span class="skill-level proficient">Proficient</span>
+                  </span>
+                </div>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="70"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-item-top">
+                <i class="fa-brands fa-laravel"></i>
+                <div class="skill-info">
+                  <span class="skill-name">Laravel</span>
+                  <span class="skill-meta">
+                    <span class="skill-percent">62%</span>
+                    <span class="skill-level proficient">Good</span>
+                  </span>
+                </div>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="70"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Databases -->
+          <div class="skill-category">
+            <div class="skill-category-header">
+              <div class="skill-category-icon">
+                <i class="fas fa-database"></i>
+              </div>
+              <h3 class="skill-category-title">Databases</h3>
+              <span class="skill-category-count">4</span>
+            </div>
+            <div class="skill-item">
+              <div class="skill-item-top">
+                <i class="fa-solid fa-leaf"></i>
+                <div class="skill-info">
+                  <span class="skill-name">MongoDB</span>
+                  <span class="skill-meta">
+                    <span class="skill-percent">85%</span>
+                    <span class="skill-level advanced">Advanced</span>
+                  </span>
+                </div>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="85"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-item-top">
+                <i class="skill-icon fas fa-database"></i>
+                <div class="skill-info">
+                  <span class="skill-name">PostgreSQL</span>
+                  <span class="skill-meta">
+                    <span class="skill-percent">85%</span>
+                    <span class="skill-level advanced">Advanced</span>
+                  </span>
+                </div>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="85"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-item-top">
+                <i class="skill-icon fas fa-table"></i>
+                <div class="skill-info">
+                  <span class="skill-name">MySQL</span>
+                  <span class="skill-meta">
+                    <span class="skill-percent">80%</span>
+                    <span class="skill-level advanced">Advanced</span>
+                  </span>
+                </div>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="80"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-item-top">
+                <i class="skill-icon fas fa-cube"></i>
+                <div class="skill-info">
+                  <span class="skill-name">Prisma</span>
+                  <span class="skill-meta">
+                    <span class="skill-percent">82%</span>
+                    <span class="skill-level advanced">Advanced</span>
+                  </span>
+                </div>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="82"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tools -->
+          <div class="skill-category">
+            <div class="skill-category-header">
+              <div class="skill-category-icon">
+                <i class="fas fa-screwdriver-wrench"></i>
+              </div>
+              <h3 class="skill-category-title">Tools</h3>
+              <span class="skill-category-count">4</span>
+            </div>
+            <div class="skill-item">
+              <div class="skill-item-top">
+                <i class="skill-icon fas fa-code-branch"></i>
+                <div class="skill-info">
+                  <span class="skill-name">Git</span>
+                  <span class="skill-meta">
+                    <span class="skill-percent">90%</span>
+                    <span class="skill-level expert">Expert</span>
+                  </span>
+                </div>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="90"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-item-top">
+                <i class="fa-brands fa-css"></i>
+                <div class="skill-info">
+                  <span class="skill-name">Tailwind CSS</span>
+                  <span class="skill-meta">
+                    <span class="skill-percent">92%</span>
+                    <span class="skill-level expert">Expert</span>
+                  </span>
+                </div>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="92"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-item-top">
+                <i class="fa-brands fa-bootstrap"></i>
+                <div class="skill-info">
+                  <span class="skill-name">Bootstrap</span>
+                  <span class="skill-meta">
+                    <span class="skill-percent">92%</span>
+                    <span class="skill-level expert">Expert</span>
+                  </span>
+                </div>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="92"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-item-top">
+                <i class="skill-icon fas fa-credit-card"></i>
+                <div class="skill-info">
+                  <span class="skill-name">Payment Integration</span>
+                  <span class="skill-meta">
+                    <span class="skill-percent">85%</span>
+                    <span class="skill-level advanced">Advanced</span>
+                  </span>
+                </div>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="85"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- ===== PROJECTS SECTION ===== -->
+    <section id="projects" class="section">
+      <div class="section-glow section-glow-1"></div>
+      <div class="container">
+        <div class="section-header reveal fade-up">
+          <span class="section-label">Projects</span>
+          <h2 class="section-title">What I've Built</h2>
+          <div class="glow-line"></div>
+          <p class="section-subtitle">
+            Real products, real impact — from fintech to AI.
+          </p>
+        </div>
+
+        <div class="projects-grid stagger-children">
+          <!-- PocketWise -->
+          <article class="project-card">
+            <div class="project-image">
+              <img src="./assets/image/pocketwise.png" alt="Pocketwise" />
+            </div>
+            <div class="project-body">
+              <h3 class="project-name">PocketWise</h3>
+              <p class="project-description">
+                Smart wallet platform helping Nigerian youth manage money
+                better. Built for the unbanked and underbanked.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">Next.js</span>
+                <span class="project-tag">Express</span>
+                <span class="project-tag">PostgreSQL</span>
+                <span class="project-tag">Anchor</span>
+              </div>
+              <div class="project-links">
+                <a href="https://pocketwise.xyz" class="btn btn-primary btn-sm"
+                  >Live Demo</a
+                >
+                <a
+                  href="https://github.com/charles806/pocketwise"
+                  class="btn btn-secondary btn-sm"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </article>
+
+          <!-- Chequemart -->
+          <article class="project-card">
+            <div class="project-image">
+              <img src="./assets/image/p1.png" alt="Chequemart" />
+            </div>
+            <div class="project-body">
+              <h3 class="project-name">Chequemart</h3>
+              <p class="project-description">
+                Escrow-enabled marketplace platform ensuring secure transactions
+                between buyers and sellers.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">React</span>
+                <span class="project-tag">Node.js</span>
+                <span class="project-tag">MongoDB</span>
+                <span class="project-tag">PostgreSQL</span>
+              </div>
+              <div class="project-links">
+                <a href="https://chequemart.com" class="btn btn-primary btn-sm"
+                  >Live Demo</a
+                >
+                <a
+                  href="https://github.com/charles806/Chequemart"
+                  class="btn btn-secondary btn-sm"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </article>
+
+          <!-- PortalWave -->
+          <article class="project-card">
+            <div class="project-image">
+              <img src="./assets/image/portalwave.png" alt="PortalWave" />
+            </div>
+            <div class="project-body">
+              <h3 class="project-name">PortalWave</h3>
+              <p class="project-description">
+                Client portal SaaS platform for agencies to manage projects,
+                invoices, and client communication.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">React</span>
+                <span class="project-tag">TypeScript</span>
+                <span class="project-tag">Express</span>
+                <span class="project-tag">Prisma</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://portalwave.vercel.app/"
+                  class="btn btn-primary btn-sm"
+                  >Live Demo</a
+                >
+                <a
+                  href="https://github.com/charles806/client-portal-frontend"
+                  class="btn btn-secondary btn-sm"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </article>
+
+          <!-- Green AI -->
+          <article class="project-card">
+            <div class="project-image">
+              <img src="./assets/image/greenai.png" alt="Green Ai" />
+            </div>
+            <div class="project-body">
+              <h3 class="project-name">Green AI</h3>
+              <p class="project-description">
+                AI productivity and document intelligence platform featuring
+                image analysis, translation, and document Q&A.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">React</span>
+                <span class="project-tag">AI/ML</span>
+                <span class="project-tag">Document QA</span>
+                <span class="project-tag">Translation</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://greenxai.vercel.app"
+                  class="btn btn-primary btn-sm"
+                  >Live Demo</a
+                >
+                <a
+                  href="https://github.com/isaiahgreensofiri123/Greenai3"
+                  class="btn btn-secondary btn-sm"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </article>
+
+          <!-- LegalGee -->
+          <article class="project-card">
+            <div class="project-image">
+              <img src="./assets/image/legalgee.png" alt="Legal Gee" />
+            </div>
+            <div class="project-body">
+              <h3 class="project-name">LegalGee</h3>
+              <p class="project-description">
+                AI Legal Assistant making legal information accessible and
+                understandable for everyday Nigerians.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">React</span>
+                <span class="project-tag">TypeScript</span>
+                <span class="project-tag">Supabase</span>
+              </div>
+              <div class="project-links">
+                <a href="https://legalgee.com" class="btn btn-primary btn-sm"
+                  >Live Demo</a
+                >
+                <a href="#" class="btn btn-secondary btn-sm">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Trinerd -->
+          <article class="project-card">
+            <div class="project-image">
+              <img src="./assets/image/trinerd.png" alt="Trinerd" />
+            </div>
+            <div class="project-body">
+              <h3 class="project-name">Trinerd Agency</h3>
+              <p class="project-description">
+                Software development agency helping startups ship fast. From MVP
+                to scale — we build it.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">Next.js</span>
+                <span class="project-tag">TypeScript</span>
+                <span class="project-tag">Tailwind</span>
+                <span class="project-tag">Figma</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://trinerd.vercel.app"
+                  target="_blank"
+                  rel="noopener"
+                  class="btn btn-primary btn-sm"
+                  >Visit Site</a
+                >
+                <a
+                  href="https://github.com/charles806/trinerd"
+                  class="btn btn-secondary btn-sm"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- ===== EXPERIENCE SECTION ===== -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header reveal fade-up">
+          <span class="section-label">Experience</span>
+          <h2 class="section-title">My Journey</h2>
+          <div class="glow-line"></div>
+          <p class="section-subtitle">
+            Building products and teams since day one.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-date">2026 — Present</div>
+              <h3 class="timeline-title">
+                Founder — PocketWise Technologies Ltd
+              </h3>
+              <p class="timeline-subtitle">
+                Building the smart wallet for Nigerian youth.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-date">2025 — Present</div>
+              <h3 class="timeline-title">CTO — Green AI</h3>
+              <p class="timeline-subtitle">
+                AI productivity and document intelligence platform.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-date">2026 — Present</div>
+              <h3 class="timeline-title">Co-Founder — Trinerd Agency</h3>
+              <p class="timeline-subtitle">
+                Software development agency for startups.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-date">2023 — Present</div>
+              <h3 class="timeline-title">Freelance Full-Stack Developer</h3>
+              <p class="timeline-subtitle">
+                Building fintech, SaaS, and AI solutions for clients.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-date">2025 — 2027</div>
+              <h3 class="timeline-title">
+                Student — John Bosco Institute of Technology
+              </h3>
+              <p class="timeline-subtitle">
+                Pursuing a diploma in Information Technology
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- ===== SERVICES SECTION ===== -->
+    <section id="services" class="section">
+      <div class="section-glow section-glow-2"></div>
+      <div class="container">
+        <div class="section-header reveal fade-up">
+          <span class="section-label">Services</span>
+          <h2 class="section-title">What I Do</h2>
+          <div class="glow-line"></div>
+          <p class="section-subtitle">
+            From ideation to deployment — full-cycle product development.
+          </p>
+        </div>
+
+        <div class="services-grid stagger-children">
+          <div class="service-card">
+            <div class="service-icon"><i class="fas fa-laptop-code"></i></div>
+            <h3>Full-Stack Development</h3>
+            <p>End-to-end web applications built with modern technologies.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-building-columns"></i>
+            </div>
+            <h3>Fintech Development</h3>
+            <p>Payment systems, wallets, and financial infrastructure.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon"><i class="fas fa-credit-card"></i></div>
+            <h3>Payment Integrations</h3>
+            <p>Paystack, Flutterwave, and custom payment solutions.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon"><i class="fas fa-cloud"></i></div>
+            <h3>SaaS Development</h3>
+            <p>Multi-tenant platforms with scalable architecture.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon"><i class="fas fa-rocket"></i></div>
+            <h3>Startup MVP Development</h3>
+            <p>From idea to working product in weeks, not months.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon"><i class="fas fa-brain"></i></div>
+            <h3>Technical Consulting</h3>
+            <p>Architecture reviews, tech strategy, and team guidance.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- ===== TESTIMONIALS SECTION ===== -->
+    <section id="testimonials" class="section testimonials">
+      <div class="container">
+        <div class="section-header reveal fade-up">
+          <span class="section-label">Testimonials</span>
+          <h2 class="section-title">What People Say</h2>
+          <div class="glow-line"></div>
+          <p class="section-subtitle">
+            Feedback from clients and collaborators.
+          </p>
+        </div>
+
+        <div class="testimonial-slider">
+          <div class="testimonial-track">
+            <div class="testimonial-slide">
+              <div class="testimonial-card glass-card">
+                <div class="testimonial-avatar">TO</div>
+                <p class="testimonial-text">
+                  "Charles is one of the most talented developers I've worked
+                  with. His ability to understand product requirements and ship
+                  clean, scalable code is exceptional. He thinks like a founder,
+                  not just a developer."
+                </p>
+                <h4 class="testimonial-name">Tunde O.</h4>
+                <p class="testimonial-role">Co-Founder, Tech Startup</p>
+              </div>
+            </div>
+
+            <div class="testimonial-slide">
+              <div class="testimonial-card glass-card">
+                <div class="testimonial-avatar">AM</div>
+                <p class="testimonial-text">
+                  "Working with Charles on our fintech platform was a
+                  game-changer. He delivered ahead of schedule and the code
+                  quality was outstanding. He truly understands the African tech
+                  ecosystem."
+                </p>
+                <h4 class="testimonial-name">Amina M.</h4>
+                <p class="testimonial-role">Product Manager, Fintech</p>
+              </div>
+            </div>
+
+            <div class="testimonial-slide">
+              <div class="testimonial-card glass-card">
+                <div class="testimonial-avatar">KC</div>
+                <p class="testimonial-text">
+                  "Charles brought our MVP to life in record time. His deep
+                  understanding of both frontend and backend made him invaluable
+                  during our early stage. I'd recommend him to any startup
+                  looking to ship fast."
+                </p>
+                <h4 class="testimonial-name">Kelechi C.</h4>
+                <p class="testimonial-role">CEO, SaaS Platform</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-controls">
+            <button
+              class="testimonial-btn testimonial-prev"
+              aria-label="Previous testimonial"
+            >
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <line x1="19" y1="12" x2="5" y2="12" />
+                <polyline points="12 19 5 12 12 5" />
+              </svg>
+            </button>
+            <div class="testimonial-dots">
+              <span class="testimonial-dot active" data-index="0"></span>
+              <span class="testimonial-dot" data-index="1"></span>
+              <span class="testimonial-dot" data-index="2"></span>
+            </div>
+            <button
+              class="testimonial-btn testimonial-next"
+              aria-label="Next testimonial"
+            >
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal fade-up">
+          <span class="section-label">Contact</span>
+          <h2 class="section-title">Let's Build Together</h2>
+          <div class="glow-line"></div>
+          <p class="section-subtitle">
+            Have a project, idea, or collaboration in mind? Reach out.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal fade-left">
+            <h3>Get in Touch</h3>
+            <p>
+              I'm always open to discussing new projects, product ideas, or
+              opportunities to build something impactful for Africa.
+            </p>
+
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div>
+                <div class="contact-item-label">Email</div>
+                <div class="contact-item-value">
+                  <a href="mailto:charles@example.com">c08445333@gmail.com</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <i class="fas fa-location-dot"></i>
+              </div>
+              <div>
+                <div class="contact-item-label">Location</div>
+                <div class="contact-item-value">Nigeria</div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <i class="fas fa-briefcase"></i>
+              </div>
+              <div>
+                <div class="contact-item-label">Availability</div>
+                <div class="contact-item-value">Open to opportunities</div>
+              </div>
+            </div>
+
+            <div class="contact-socials">
+              <a
+                href="https://github.com/charles806"
+                class="contact-social-link"
+                aria-label="GitHub"
+                target="_blank"
+                rel="noopener"
+              >
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
+                  />
+                </svg>
+              </a>
+              <a
+                href="linkedin.com/in/charles-romeo"
+                class="contact-social-link"
+                aria-label="LinkedIn"
+                target="_blank"
+                rel="noopener"
+              >
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+                  />
+                </svg>
+              </a>
+              <a
+                href="https://instagram.com/codecraftter"
+                class="contact-social-link"
+                aria-label="Instagram"
+                target="_blank"
+                rel="noopener"
+              >
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"
+                  />
+                </svg>
+              </a>
+              <a
+                href="https://www.tiktok.com/@buildwithcharle_s"
+                class="contact-social-link"
+                aria-label="X (Twitter)"
+                target="_blank"
+                rel="noopener"
+              >
+                <i class="fa-brands fa-tiktok"></i>
+              </a>
+            </div>
+          </div>
+
+          <form
+            class="contact-form reveal fade-right"
+            id="contact-form"
+            novalidate
+          >
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Your name"
+                required
+              />
+              <span class="form-error">Please enter your name</span>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="your@email.com"
+                required
+              />
+              <span class="form-error">Please enter a valid email</span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                placeholder="Tell me about your project..."
+                required
+              ></textarea>
+              <span class="form-error">Please enter your message</span>
+            </div>
+
+            <button type="submit" class="btn btn-primary">
+              Send Message
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <line x1="22" y1="2" x2="11" y2="13" />
+                <polygon points="22 2 15 22 11 13 2 9 22 2" />
+              </svg>
+            </button>
+
+            <div class="form-success">
+              <div class="form-success-icon">
+                <i class="fas fa-circle-check"></i>
+              </div>
+              <h4>Message Sent!</h4>
+              <p>
+                Thanks for reaching out. I'll get back to you within 24 hours.
+              </p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+      <div class="container">
+        <p>
+          &copy; <span id="year"></span> Charles Anene. Built with
+          <i class="fas fa-heart" style="color: var(--primary)"></i> in Nigeria.
+        </p>
+        <div class="footer-links">
+          <a href="https://github.com/charles806" target="_blank" rel="noopener"
+            >GitHub</a
+          >
+          <a
+            href="https://instagram.com/codecraftter"
+            target="_blank"
+            rel="noopener"
+            >Instagram</a
+          >
+          <a href="mailto:c08445333@gmail.com">Email</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ===== BACK TO TOP ===== -->
+    <button class="back-to-top" aria-label="Back to top">
+      <svg
+        width="20"
+        height="20"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <line x1="12" y1="19" x2="12" y2="5" />
+        <polyline points="5 12 12 5 19 12" />
+      </svg>
+    </button>
+
+    <!-- ===== SCRIPTS ===== -->
+    <script src="js/particles.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
